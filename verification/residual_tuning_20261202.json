@@ -1,0 +1,118 @@
+{
+  "historical_static_tcp_residual": {
+    "rows": 3925,
+    "mean": [
+      -0.002213042851010951,
+      -9.847146676436273e-05,
+      9.859925362864097e-05,
+      0.0017576911115620801,
+      -0.0019666675013243996,
+      -0.020072401020928922
+    ],
+    "rms_per_axis": [
+      0.3827980358648796,
+      0.3483738079037081,
+      0.1700870460884984,
+      0.012756558676499191,
+      0.013146779984914553,
+      0.02892239887461134
+    ],
+    "abs_p99": [
+      1.0588213145244134,
+      1.0963857935560422,
+      0.5074290642043084,
+      0.03499596109601165,
+      0.03721946141595625,
+      0.06827956461002688
+    ],
+    "abs_max": [
+      1.3256001876083894,
+      1.3942871502020513,
+      0.7041524802851056,
+      0.051438481635027324,
+      0.057688869160384376,
+      0.09319697228941144
+    ]
+  },
+  "latest_episode": {
+    "episode": "episode_20261202T092025_954842Z",
+    "reason": "control_deadline",
+    "contact_status": "operator confirmed mixed hand/environment contact; not a no-contact residual dataset",
+    "control_compute_before_send_ms_p99": 28.3495,
+    "control_compute_before_send_ms_max": 68.3449,
+    "sdk_call_ms_p50": 0.1009,
+    "actual_failing_dt_ms": null,
+    "deadline_limit_ms": 60.0
+  },
+  "recommended_profile": "configs/collection_balanced.json",
+  "recommended_controller": {
+    "rate_hz": 50,
+    "mass": [
+      3,
+      3,
+      3,
+      0.06,
+      0.06,
+      0.06
+    ],
+    "damping": [
+      87.635609,
+      87.635609,
+      87.635609,
+      1.239355,
+      1.239355,
+      1.239355
+    ],
+    "stiffness": [
+      1000,
+      1000,
+      1000,
+      10,
+      10,
+      10
+    ],
+    "deadband": [
+      1.3,
+      1.3,
+      0.8,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "reference_lead_m": 0.008,
+    "reference_lead_rad": 0.06,
+    "speed_m_s": 0.025,
+    "speed_rad_s": 0.1,
+    "accel_m_s2": 0.15,
+    "accel_rad_s2": 0.6,
+    "damping_design_ratio": 0.8,
+    "reference_policy": "separate_nominal_effective_v1"
+  },
+  "damping_ratios": [
+    0.7999999981667125,
+    0.7999999981667125,
+    0.7999999981667125,
+    0.8000002125064821,
+    0.8000002125064821,
+    0.8000002125064821
+  ],
+  "ideal_unlimited_2percent_settling_s": [
+    0.27386127875258304,
+    0.27386127875258304,
+    0.27386127875258304,
+    0.38729833462074165,
+    0.38729833462074165,
+    0.38729833462074165
+  ],
+  "rest_to_rest_10mm_kinematic_lower_bound_s": {
+    "previous": 0.9666666666666668,
+    "recommended": 0.5666666666666667
+  },
+  "current_hardware_calibration_reidentified": false,
+  "real_motion_performed": false,
+  "limits": [
+    "Historical static residuals are not current dynamic force-error bounds.",
+    "Kinematic travel times omit plant bandwidth, delays and controller settling.",
+    "Old generic deadline event cannot reveal the exact failing cycle interval."
+  ]
+}

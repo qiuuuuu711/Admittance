@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rm65-contact-collection"
+version = "0.1.0"
+description = "Timestamped RM65/HEX teleoperation and second-order admittance dataset collection"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+hardware = ["robotic-arm==1.1.6", "hidapi>=0.14"]
+gripper = ["pyserial>=3.5"]
+
+[project.scripts]
+rm65-collect = "rm65_collect.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["rm65_collect*"]

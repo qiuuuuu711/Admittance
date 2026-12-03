@@ -1,0 +1,41 @@
+{
+  "G_w": [
+    -0.09075628447585578,
+    0.06832342220385912,
+    -8.90124455275331
+  ],
+  "B": [
+    0.0704909859867271,
+    0.02522113529142378,
+    9.068914991220831
+  ],
+  "r": [
+    8.645732523696858e-05,
+    -0.0010333399318174646,
+    0.05934511356942832
+  ],
+  "T_bias": [
+    -0.009135375361268,
+    0.019958303737774893,
+    0.0019904636403223
+  ],
+  "n_segments": 23,
+  "rms_F": 0.29579964459819125,
+  "rms_T": 0.011774719669819361,
+  "cond_A": 1.2097474670662356,
+  "cond_torque": 8.301710347555108,
+  "max_abs_residual_F": 0.9785534075704252,
+  "max_abs_residual_T": 0.025572731480599627,
+  "equivalent_payload_mass_kg": 0.907748253507049,
+  "source_file": "C:\\workplace\\projects\\Gesture\\05_admittance\\calib\\data\\calib_tool.csv",
+  "source_sha256": "b97df98ec9343032ade13e54dc24eb5b5b287417f8b9b215d01b42aa3149b458",
+  "source_rows": 4600,
+  "duplicate_segment_seq_rows": 675,
+  "deduplicated": false,
+  "excluded_segments": [],
+  "pose_averaging": "SO3 geometric mean",
+  "frame_assumption": "Stored extrinsic XYZ RPY must rotate sensor axes into base axes.",
+  "payload_state": "historical gripper without the newly specified pin",
+  "verified_for_current_payload": false,
+  "residual_interpretation": "In-sample static fit RMS, not an online contact-force error bound."
+}

@@ -1,0 +1,253 @@
+{
+  "verified_at_utc": "2026-12-03T06:13:25.316891+00:00",
+  "python": "3.13.14 (main, Jun 11 2026, 04:04:46) [MSC v.1944 64 bit (AMD64)]",
+  "tests": 137,
+  "failures": 0,
+  "errors": 0,
+  "offline_success": true,
+  "hardware_connections_performed": false,
+  "real_motion_performed": false,
+  "physical_stop_latency_measured": false,
+  "checks": [
+    "static force equilibrium",
+    "geometric rotational spring gradient",
+    "gravity and sensor-to-TCP wrench transforms",
+    "soft/hard thresholds",
+    "deadman and motion preflight",
+    "zero-only velocity arming from STOP",
+    "fresh state feedback before nonzero commands; persistent STOP cannot arm",
+    "toggle activation, debounce, immediate stop and keyboard speed scaling",
+    "live observation snapshot clock race; real stale/future timestamps still rejected",
+    "paired robot/HEX snapshots and numeric skew failure diagnostics",
+    "fixed nominal equilibrium with limited execution reference; release returns to anchor",
+    "bounded historical pairing; stale/future data and every-packet force stops retained",
+    "per-axis residual dead zones preserve the spring and raw measured wrench",
+    "pre-send deadline and freshness guards; interpreter switch interval restored",
+    "balanced profile ratios, conditional braking margins and delayed synthetic return",
+    "inner workspace cage with unchanged hard limits; finite-bandwidth synthetic retraction",
+    "workspace switch disables reference/velocity cage and hard pose bounds together",
+    "workspace default/legacy enabled; other guards retained when off; export state separation",
+    "reference switch disables advance freeze and spring-error saturation together",
+    "full translation/rotation restoring spring; workspace/soft force independent; legacy export normalization",
+    "new session stop/current TCP snapshot before velocity entry; no saved pose restored",
+    "direct exit stop without velocity reentry; zero-arming translation/rotation drift stops",
+    "requested high-follow 50 Hz accepted; either follow mode retains fresh-session startup/direct stop",
+    "strict follow boolean validation, detailed joint errors and high/low export separation",
+    "source timestamps and stale data",
+    "unknown/rejected command stops without retry",
+    "independent watchdog stop logic",
+    "CRC, sequence wrap, duplication, missing samples",
+    "episode-disjoint split and training-only normalization",
+    "static observation export and gravity regression",
+    "TCP pivot identification",
+    "synthetic 30 ms relative delay recovery within 2 ms"
+  ],
+  "synthetic_example": {
+    "quality": {
+      "episode": "episode_20261203T061325_319663Z",
+      "mode": "simulation",
+      "outcome": "completed",
+      "source_counts": {
+        "robot": 500,
+        "hex": 500,
+        "control": 249
+      },
+      "aligned_rows": 249,
+      "valid_training_rows": 140,
+      "configuration_ready": true,
+      "time_basis": "host_receive_times_minus_configured_delays",
+      "reference_policy": "separate_nominal_effective_v1",
+      "history_matched_control_rows": 0,
+      "physical_capture_alignment_certified": false,
+      "physical_time_error_bound_ms": null,
+      "configured_relative_delay_uncertainty_ms": null,
+      "online_pose_force_skew_ms": {
+        "count": 249,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "online_latest_pose_force_skew_ms": {
+        "count": 249,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "online_robot_age_ms": {
+        "count": 249,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "online_hex_age_ms": {
+        "count": 249,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "command_call_ms": {
+        "count": 249,
+        "p50": 0.1,
+        "p95": 0.1,
+        "p99": 0.1,
+        "max": 0.1,
+        "mean": 0.09999999999999999
+      },
+      "control_period_ms": {
+        "count": 248,
+        "p50": 20.0,
+        "p95": 20.0,
+        "p99": 20.0,
+        "max": 20.0,
+        "mean": 20.0
+      },
+      "control_period_abs_error_ms": {
+        "count": 248,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "robot_packet_interval_ms": {
+        "count": 499,
+        "p50": 10.0,
+        "p95": 10.0,
+        "p99": 10.0,
+        "max": 10.0,
+        "mean": 10.0
+      },
+      "hex_packet_interval_ms": {
+        "count": 499,
+        "p50": 10.0,
+        "p95": 10.0,
+        "p99": 10.0,
+        "max": 10.0,
+        "mean": 10.0
+      },
+      "offline_robot_nearest_ms": {
+        "count": 249,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "offline_hex_nearest_ms": {
+        "count": 249,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "offline_robot_bracket_ms": {
+        "count": 249,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "offline_hex_bracket_ms": {
+        "count": 249,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "host_support_budget_ms": {
+        "count": 249,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "conditional_position_budget_m": {
+        "count": 249,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "hex_duplicate_total": 0,
+      "hex_lost_total": 0,
+      "hex_out_of_order_total": 0,
+      "hex_loss_fraction_from_sequence": 0.0,
+      "window_samples": 16,
+      "rate_hz": 50,
+      "window_endpoint_span_s": 0.3,
+      "window_coverage_s": 0.32,
+      "notes": [
+        "Support distances quantify resampling geometry, not sensor acquisition-time accuracy.",
+        "Position budget assumes the configured speed bound and excludes unknown physical delays.",
+        "No extrapolation across long gaps; no teacher alignment using ground-truth reference."
+      ]
+    },
+    "split_window_counts": {
+      "train": 110,
+      "validation": 110,
+      "test": 110
+    },
+    "sample_shapes": {
+      "actual_pose": [
+        16,
+        7
+      ],
+      "reference_pose": [
+        16,
+        7
+      ],
+      "wrench": [
+        16,
+        6
+      ]
+    }
+  },
+  "torch_collation": {
+    "version": "2.14.0+cpu",
+    "actual_pose": [
+      2,
+      16,
+      7
+    ],
+    "reference_pose": [
+      2,
+      16,
+      7
+    ],
+    "wrench": [
+      2,
+      16,
+      6
+    ]
+  },
+  "source_sha256": {
+    "rm65_collect\\__init__.py": "a3887e6a34155bbdae65165d425a94c5729096224152244eaa72c6840029861b",
+    "rm65_collect\\__main__.py": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
+    "rm65_collect\\cli.py": "f950b1fbe824b48f75d046dd37a2e7693b903feb19f2e13cea47b03fc47a9b79",
+    "rm65_collect\\config.py": "6f68d43f7e5f119bc2032c4862f3433be0d0aae077d21417860ef2ee98b333c0",
+    "rm65_collect\\control.py": "182ce50917ff96252a8b26b9ef5e895e540ea28b84bf6efcf417c0a2084e530a",
+    "rm65_collect\\dataset.py": "1572a8d0188bdd72223a44a226a8db4fb980b4caad4af32c866ef2f22d19d42a",
+    "rm65_collect\\devices.py": "aba89bace05341b9fb403caf2650a833127bc0dc692e10812f3b4f5c8c7b862c",
+    "rm65_collect\\geometry.py": "61d304d6e4fcae3b944eb1e42c4f4c660ae8892281d21863dbeab4c14d7e9e38",
+    "rm65_collect\\gripper.py": "90343c9f0b2370ff1b902c11372aedbec1d1a0ae83129552e9c78857753e2637",
+    "rm65_collect\\offline.py": "d1400629491f05ffa5321a196bbbeb55b8dc3a0a57f6be82a8aedf812b05a696",
+    "rm65_collect\\preprocessing.py": "8026b412c085c099a5f625e4fd27cb27dd183e704305aedfaabc8d5f8b56e3dc",
+    "rm65_collect\\recording.py": "676d07634fad02ffc3b7e0b29ea500ea0ad0d3d83172e933d9db9572d0291346",
+    "rm65_collect\\runtime.py": "0aa082f1f96c9cbe0dc55ad66acd32d18cbcf5995349ae063c8c86c2821d0381",
+    "rm65_collect\\timing.py": "f39fb9bb784e366a40f28d644b184fec4466269ff8abb4c44c643e7682805e36",
+    "rm65_collect\\watchdog.py": "915c446f24b69395c8f20f322cad7a3f31d0d6ed06480e85dda5ef5b8cfa8151"
+  }
+}

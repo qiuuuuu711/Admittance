@@ -1,0 +1,176 @@
+{
+  "destination": "C:\\workplace\\projects\\Gesture\\07_train",
+  "published_files": 37,
+  "original_files_preserved": [
+    {
+      "path": "C:\\workplace\\projects\\Gesture\\07_train\\实机训练部署清单.md",
+      "sha256": "4E24E326B4B8D34C2A5317B465E4FDB5EC477D12BAC3595991EC9F62FD134C58"
+    },
+    {
+      "path": "C:\\workplace\\projects\\Gesture\\07_train\\预处理\\素材\\法兰1+hex+法兰2高度.png",
+      "sha256": "B78839F81FF84F05493ABA30D6C7EB24C3296B493774E2879FCE45D690F88F51"
+    },
+    {
+      "path": "C:\\workplace\\projects\\Gesture\\07_train\\预处理\\素材\\法兰1高度.png",
+      "sha256": "05B7C329052B13B2CAC15581B5CD6F5105533EB8282765E18D594440C38050A9"
+    },
+    {
+      "path": "C:\\workplace\\projects\\Gesture\\07_train\\预处理\\素材\\TCP偏移与重力补偿.md",
+      "sha256": "7AB14E5C02E6B47C5F307DD630E9FFBF39B752D95C97DD2A76538076FBEE4899"
+    },
+    {
+      "path": "C:\\workplace\\projects\\Gesture\\07_train\\预处理\\素材\\TCP偏移与重力补偿.pdf",
+      "sha256": "921142B67FD1BB42FF9C94E5B20174E69DA7ED5BEBA70BF1B431A143227EBD67"
+    }
+  ],
+  "copied_files": [
+    {
+      "relative": ".gitignore",
+      "sha256": "AD254D1ABE01BFDB2139695760B067CB282985A92A91C67EB47D8D4D5B5A52A4"
+    },
+    {
+      "relative": "pyproject.toml",
+      "sha256": "3C8C085B3E64C6D53C64A811B6EB5C2717135ACFB23563E8C48DA0B36BE45F4C"
+    },
+    {
+      "relative": "README.md",
+      "sha256": "8AF8FC862E2A4782083E18A7E30D61C69DBDC2971C433AA428ADE1D720E86E7D"
+    },
+    {
+      "relative": "requirements.txt",
+      "sha256": "AB9AA85A2EA12FC2AFE6E1922ABCB457E25FF961DB28BB90E3F6D9268B5D330B"
+    },
+    {
+      "relative": "configs\\collection.json",
+      "sha256": "BB0E0D5CF5348876F399F5920D207797CB4E6C527F9EB39721A8B280D466864B"
+    },
+    {
+      "relative": "configs\\payload_gripper.example.json",
+      "sha256": "87044AED8D035B71B82254E5A8460B63C6324B1F78E53C2D97E4C642ADED52C4"
+    },
+    {
+      "relative": "docs\\数据集接口.md",
+      "sha256": "F380D202B40B39039E693390A7BA3BC6B8D17D4853CD4010702CB0675010A128"
+    },
+    {
+      "relative": "rm65_collect\\__init__.py",
+      "sha256": "A3887E6A34155BBDAE65165D425A94C5729096224152244EAA72C6840029861B"
+    },
+    {
+      "relative": "rm65_collect\\__main__.py",
+      "sha256": "3129ADFF95E0F38B87AB34CDDFC27082C7892BCAEC267FF5D40F160FDF55B44A"
+    },
+    {
+      "relative": "rm65_collect\\cli.py",
+      "sha256": "FBF2F325893442ED0B7E94643DD6684409DBEA9D4319E4FEAEDA4E9CD613543C"
+    },
+    {
+      "relative": "rm65_collect\\config.py",
+      "sha256": "D50F2AAF2396932C7CC2B138EF27D746F901E5DD34FB026D8F6D1F4E702B850B"
+    },
+    {
+      "relative": "rm65_collect\\control.py",
+      "sha256": "030AA873D8E57AF9A7C1AF24C3CDFCBD2A1C2A7E876FFB04F9EBB4EBFEC20C13"
+    },
+    {
+      "relative": "rm65_collect\\dataset.py",
+      "sha256": "1C67999EC448E237E145D4A2DE18CFD768395552F80E90B9399B727C96C2FAF1"
+    },
+    {
+      "relative": "rm65_collect\\devices.py",
+      "sha256": "272C2B2E9477279C0EE6AF28C7B2A779E0B3C7D0C443B72170D4AD0D4ED7AF5E"
+    },
+    {
+      "relative": "rm65_collect\\geometry.py",
+      "sha256": "AAF134C680BD47B45FF46F084BEA831DE672CF3526316C808EA8773CEA55F854"
+    },
+    {
+      "relative": "rm65_collect\\gripper.py",
+      "sha256": "90343C9F0B2370FF1B902C11372AEDBEC1D1A0AE83129552E9C78857753E2637"
+    },
+    {
+      "relative": "rm65_collect\\offline.py",
+      "sha256": "8429514A38C596477960EA7461788A552EBDC6B6E4FB06BD87861E9F4F561DEF"
+    },
+    {
+      "relative": "rm65_collect\\preprocessing.py",
+      "sha256": "5F0AB5934D597C69C31EE5407B8A0F3066883A308A253FF3F33B236BB2162522"
+    },
+    {
+      "relative": "rm65_collect\\recording.py",
+      "sha256": "676D07634FAD02FFC3B7E0B29EA500EA0AD0D3D83172E933D9DB9572D0291346"
+    },
+    {
+      "relative": "rm65_collect\\runtime.py",
+      "sha256": "1CB11EC82D80559B8BEAD222F6052C85A2461C5F4CE0626D680B8A97D1CFBC1A"
+    },
+    {
+      "relative": "rm65_collect\\timing.py",
+      "sha256": "3579D4A3863742F144BDB954C49A2A8A0DC85076F242F2B1F1D4FDF405CDB549"
+    },
+    {
+      "relative": "rm65_collect\\watchdog.py",
+      "sha256": "915C446F24B69395C8F20F322CAD7A3F31D0D6ED06480E85DDA5EF5B8CFA8151"
+    },
+    {
+      "relative": "tests\\test_control_and_geometry.py",
+      "sha256": "F3D4D356507D61FBEB3D26A555807DC0520F7834779CA5EB37DF9A6926A320D4"
+    },
+    {
+      "relative": "tests\\test_dataset_and_preprocessing.py",
+      "sha256": "4D1C64ACA45920F934A8514C29E4AA2F627893761DF1A78C090AD448BC49D62C"
+    },
+    {
+      "relative": "tests\\test_protocol_and_timing.py",
+      "sha256": "DF4B71F1EFBCB7E8590C35A3644B70FAB7E909AA063356B32BA7540C79CC5F2C"
+    },
+    {
+      "relative": "tests\\test_runtime_safety.py",
+      "sha256": "BFC511B440F09334400416D3A8FCC1F1B31093FB58AA4875A852DD79CFFF4965"
+    },
+    {
+      "relative": "tools\\verify_workspace.py",
+      "sha256": "D3579501BE6B570AA572C6A466CD2758CA1EEBB89C564290C70E23A35815631A"
+    },
+    {
+      "relative": "verification\\offline_checks.json",
+      "sha256": "7F669A015D3D13E857CD0E95C769B2C597C22DD978F1783F9F431156CB2B626F"
+    },
+    {
+      "relative": "预处理\\01_装配与坐标系.md",
+      "sha256": "F514B8C7E4CF8DB4CE169EFC939DD21DB35ACE116633C3C65A5BC2B3D9AFCC8A"
+    },
+    {
+      "relative": "预处理\\02_重力补偿辨识.md",
+      "sha256": "5AF63AA73340EB1822DD8754CBF960148C9FCA719BA8FDB87DD239917F32AD72"
+    },
+    {
+      "relative": "预处理\\03_TCP与六维力转换.md",
+      "sha256": "106A2DC8DBC93A7CABD5C01E91B0F32EE40AEB3609618A11CFD7594D4E7BAACB"
+    },
+    {
+      "relative": "预处理\\04_时间对齐.md",
+      "sha256": "5EA8EC5BD9E00F5869792F7B5FA3056B463C559CABBBB2ABB18A5E39D51741A9"
+    },
+    {
+      "relative": "预处理\\README.md",
+      "sha256": "2B5C82B1A1E4508A3ACCC34920B859C0FAFD331825C2601B87DDF1EC03BBF528"
+    },
+    {
+      "relative": "预处理\\tcp_measurements.example.csv",
+      "sha256": "2D03D8253F35E27E5EE619E6340A78DCD46B1B56B82A6B868BF53FF7253970E1"
+    },
+    {
+      "relative": "预处理\\results\\assembly_status.json",
+      "sha256": "0113E29ED273C3BF40DD08EFBBA3ECA4E0ABDE47CE3ED1B5525B1CEAAF34974A"
+    },
+    {
+      "relative": "预处理\\results\\legacy_refit.json",
+      "sha256": "F49A2AC5F6C72162C527CD69511C9AAEA0F827F295187AC42366A6BF94E92F11"
+    },
+    {
+      "relative": "预处理\\results\\legacy_unique_seq_refit.json",
+      "sha256": "14FECD862459219672A0BC0CF26426421206BA79C1D70AD2016B423DFFB0E40A"
+    }
+  ]
+}

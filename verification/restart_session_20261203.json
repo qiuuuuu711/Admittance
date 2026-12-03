@@ -1,0 +1,179 @@
+{
+  "generated_utc": "2026-12-03T03:47:11.869811+00:00",
+  "hardware_connections_performed": false,
+  "real_motion_performed": false,
+  "observations": [
+    {
+      "episode": "episode_20261203T033201_874170Z",
+      "reason": "command_inputs_expired: robot_age_ms=52.878 hex_age_ms=52.503",
+      "initial_pose_rpy": [
+        -0.126988,
+        -0.29988,
+        0.246209,
+        3.092,
+        0.005,
+        -0.38
+      ],
+      "last_measured_pose_wxyz": [
+        -0.13018099963665009,
+        -0.3104209899902344,
+        0.1575710028409958,
+        0.023153009460462445,
+        0.9754064073324948,
+        -0.21861009688252947,
+        -0.015997006865352843
+      ],
+      "control_rows": 2041,
+      "arming_rows": 51,
+      "all_recorded_arming_velocities_zero": true,
+      "first_reference": [
+        -0.1269579976797104,
+        -0.29986101388931274,
+        0.24613800644874573,
+        0.02353000459659588,
+        0.9816511656538516,
+        -0.18908703381210346,
+        -0.007309001180677442
+      ],
+      "first_actual_pose": [
+        -0.1269579976797104,
+        -0.29986101388931274,
+        0.24613800644874573,
+        0.02353000459659588,
+        0.9816511656538516,
+        -0.18908703381210346,
+        -0.007309001180677442
+      ],
+      "last_reference": [
+        -0.13011655771464953,
+        -0.31043744950531155,
+        0.14137851627682888,
+        0.02712205714414382,
+        0.97532004472216,
+        -0.2182943367188503,
+        -0.01904696658029914
+      ],
+      "first_bad_joint_errors": null,
+      "first_bad_ms_after_init": null,
+      "source_sha256": {
+        "arming.jsonl": "8978933dacf497b078605bd0919f7bf2a732ff6627eebd225b83f9d786b05c7c",
+        "control.jsonl": "b31f0a56a6138c497a80fa6eb779d0c7f03e86b7ba5169e8a2efa11442a79a3e",
+        "events.jsonl": "48b4e619c04d9a2d2a33f0774427b303f9b9cbe49665739c57136456aa5ae2e4",
+        "hex.jsonl": "33019f145a7998a31cfae3d717d739d6330521d2932d396c06d878b8fbd16af5",
+        "metadata.json": "1f73cafe8a784e1240fd284a76d39cb8ec416016093fa5a6f183d5d19e9e9c2a",
+        "mouse.jsonl": "8d57401fdd2a721034f140dd79850256791c493660954e6e6477d9cba8d9d7b4",
+        "robot.jsonl": "0dbc22d5272641fb8a5d4b2e40544d030d7b9b4f3b61e7fb087c40ca03ebe2ec",
+        "startup.jsonl": "5b8f6715ce37d421b6595f4d710186e308556c12d924a94b0928ae5676f0afc5",
+        "watchdog.json": "9c15f0ec8ef516476f9a85d388709a4c74dfffe90320113624e21adb98557d10"
+      }
+    },
+    {
+      "episode": "episode_20261203T033317_394756Z",
+      "reason": "velocity_arming_timeout: blocked=unloaded_force,unloaded_torque; arm_status=17(VELOCITY_STREAMING); F=16.121 N T=0.136 Nm speed=0.000173 m/s; quiet=0.00/1.00 s",
+      "initial_pose_rpy": [
+        -0.130153,
+        -0.310406,
+        0.176276,
+        3.089,
+        0.021,
+        -0.441
+      ],
+      "last_measured_pose_wxyz": [
+        -0.1301559954881668,
+        -0.31037500500679016,
+        0.15752500295639038,
+        0.02309601573374095,
+        0.9754336237173555,
+        -0.2184841408719454,
+        -0.016140011347682233
+      ],
+      "control_rows": 0,
+      "arming_rows": 147,
+      "all_recorded_arming_velocities_zero": true,
+      "first_reference": null,
+      "first_actual_pose": null,
+      "last_reference": null,
+      "first_bad_joint_errors": null,
+      "first_bad_ms_after_init": null,
+      "source_sha256": {
+        "arming.jsonl": "a72aa4a7cbddfdbe7040bf707d404a8caf08b402d1b4321eb5031629d2a43381",
+        "events.jsonl": "9414420570bae90ef5e93cce66bfb3c068c3ee5f82f431369f222bc7c69b086b",
+        "hex.jsonl": "c0ea6daad0afbc601ef4c50171c5462464e5bd4c5d1152354c851d0fba6d89a7",
+        "metadata.json": "e4f92225060871208054555592a5032c1d94ece76a1fbc599e1ba9d06ea83b95",
+        "robot.jsonl": "37df490748e6d994ddc37f230a00993422a70ec242e9fe5f8f3496c8b21a5db6",
+        "startup.jsonl": "5ee63ba162869f809da39d8691da0fe582a2da2175ffe788722e9c2bea666907",
+        "watchdog.json": "083570e458b25a886a9103a54eaaff9d3d5707fd5c160aa3870e52b0f05fbd7c"
+      }
+    },
+    {
+      "episode": "episode_20261203T033430_781185Z",
+      "reason": "robot_error_or_invalid_state",
+      "initial_pose_rpy": [
+        -0.130147,
+        -0.310394,
+        0.197776,
+        3.089,
+        0.021,
+        -0.441
+      ],
+      "last_measured_pose_wxyz": [
+        -0.13023699820041656,
+        -0.31044599413871765,
+        0.19756199419498444,
+        0.02352002091226703,
+        0.975205859730293,
+        -0.2194441991924016,
+        -0.01626601379540812
+      ],
+      "control_rows": 0,
+      "arming_rows": 3,
+      "all_recorded_arming_velocities_zero": true,
+      "first_reference": null,
+      "first_actual_pose": null,
+      "last_reference": null,
+      "first_bad_joint_errors": [
+        0,
+        0,
+        16384,
+        0,
+        16384,
+        0
+      ],
+      "first_bad_ms_after_init": 55.8396,
+      "source_sha256": {
+        "arming.jsonl": "e5729cba7f0d812a9233e2e2f34758533b9750eb7d4f6a9ccbb55df09a4023dc",
+        "events.jsonl": "c63f190a7a3d38229aadeee80d096c8bcd128e830ae20bfaaaef38cc202c05c5",
+        "hex.jsonl": "0eee015370b60c022cd4159f495e064a0aa310be28c5891cca0616962ab41ceb",
+        "metadata.json": "d30f5d75413aa5c1d27c07562938c88c37af06fef93d62b019e3dbae0c6fd7d7",
+        "robot.jsonl": "c0d3e72b7219cb80085a8e64e2822a99303e7cabba4e27fbb1cfb771116a0ff2",
+        "startup.jsonl": "550bf4ca429821e79c34ab5abf11e61ad97c918691a48bef3e5dfc52a68058c4",
+        "watchdog.json": "667d3c2e947cbd2fecba9b79fedb6ff2136f768e7a047722d987c99163d66da6"
+      }
+    }
+  ],
+  "confirmed": [
+    "The collector does not load a previous episode to restore pose.",
+    "New references in successful starts equal this session measured poses.",
+    "An attempted restart moved from z=176.276 mm toward z=157.525 mm with zero-only arming.",
+    "The prior session ended at z=157.571 mm.",
+    "The subsequent restart raised 0x4000 on joints 3 and 5 before control began."
+  ],
+  "inference": "Controller-side velocity target/state persistence is consistent with the observations; internal targets were not logged and are not proven.",
+  "new_policy": [
+    "Direct stop before fresh TCP snapshot and velocity initialization; no resume or saved pose command.",
+    "Low follow at 50 Hz; reject high-follow nominal periods above 10 ms.",
+    "Compare current TCP and UDP before entry; zero-arming pose drift requests a stop.",
+    "Direct stop on exit; no velocity packet during cleanup.",
+    "Fresh measured reference after arming, initially inactive; detailed joint faults recorded."
+  ],
+  "limitations": [
+    "No documented API guarantee that stop resets a firmware internal velocity target.",
+    "No live verification or measured physical stopping-distance bound.",
+    "Trajectory-delete functions were not used as a speculative velocity reset."
+  ],
+  "sources": [
+    "https://develop.realman-robotics.com/robot/json/motionConfig/",
+    "https://develop.realman-robotics.com/robot/apipython/classes/movePlan/",
+    "https://develop.realman-robotics.com/joints/faq/errorcode/"
+  ]
+}

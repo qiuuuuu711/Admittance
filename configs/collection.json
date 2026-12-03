@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "robot": {
+    "ip": "192.168.1.18",
+    "port": 8080,
+    "connection_level": 3,
+    "udp_destination_ip": "192.168.1.100",
+    "udp_port": 8089,
+    "udp_period_ms": 10,
+    "expected_tool_name": "tcp",
+    "expected_work_name": "Base",
+    "velocity_high_follow": true
+  },
+  "hex": {
+    "ip": "192.168.1.1",
+    "port": 49152,
+    "rate_hz": 100,
+    "filter_index": 4,
+    "allowed_status": [
+      0
+    ]
+  },
+  "mouse": {
+    "vendor_id": 9583,
+    "deadman_bit": 0,
+    "stop_bit": 1,
+    "axis_deadzone": 12,
+    "full_scale": 350,
+    "max_linear_speed_m_s": 0.01,
+    "max_angular_speed_rad_s": 0.06,
+    "axis_timeout_s": 0.15,
+    "axis_rotation": [
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ]
+    ],
+    "activation_mode": "toggle",
+    "speed_scale_initial": 1.0,
+    "speed_scale_min": 0.25,
+    "speed_scale_max": 1.5,
+    "speed_scale_step": 0.25,
+    "toggle_debounce_s": 0.15
+  },
+  "frames": {
+    "verified": true,
+    "tcp_in_flange_pose_wxyz": [
+      0,
+      0,
+      0.1505,
+      1,
+      0,
+      0,
+      0
+    ],
+    "sensor_in_flange_pose_wxyz": [
+      0,
+      0,
+      0.008,
+      1,
+      0,
+      0,
+      0
+    ],
+    "notes": "Empty gripper only, d=0. Per explicit user authorization after document search, use the HEX bottom mounting-plane center as the raw torque reference: z=8 mm. Fixed-center TCP z=150.5 mm; S-to-TCP lever arm 142.5 mm. Mounting/tool axes assumed aligned. Offline force+torque compensation and point shift are complete; hardware acceptance is separate.",
+    "sensor_mounting_plane_in_flange_pose_wxyz": [
+      0,
+      0,
+      0.008,
+      1,
+      0,
+      0,
+      0
+    ],
+    "sensor_origin_from_mounting_plane_m": [
+      0,
+      0,
+      0
+    ],
+    "sensor_origin_basis": "user_authorized_mounting_plane_assumption_after_document_search",
+    "sensor_origin_assumption_authorized": true,
+    "sensor_origin_manufacturer_verified": false,
+    "preprocessing_ready": true
+  },
+  "calibration": {
+    "file": "payload_empty_gripper.json",
+    "verified": true,
+    "offline_fit_complete": true
+  },
+  "gripper": {
+    "mode": "fixed",
+    "label": "Robotiq_2F85_empty_fixed_no_pin_d0",
+    "fixed_state_confirmed": true,
+    "position_annotation": null,
+    "serial_port": "",
+    "baudrate": 115200,
+    "slave_id": 9,
+    "status_hz": 10,
+    "max_age_s": 0.3,
+    "payload_state": "empty_gripper_no_pin",
+    "pin_extension_m": 0.0
+  },
+  "controller": {
+    "rate_hz": 50,
+    "mass": [
+      5.0,
+      5.0,
+      5.0,
+      0.08,
+      0.08,
+      0.08
+    ],
+    "damping": [
+      61.967734,
+      61.967734,
+      71.554175,
+      0.783837,
+      0.783837,
+      0.783837
+    ],
+    "stiffness": [
+      300.0,
+      300.0,
+      400.0,
+      3.0,
+      3.0,
+      3.0
+    ],
+    "deadband": [
+      0.6,
+      0.6,
+      0.6,
+      0.025,
+      0.025,
+      0.025
+    ],
+    "reference_lead_m": 0.008,
+    "reference_lead_rad": 0.06,
+    "speed_m_s": 0.015,
+    "speed_rad_s": 0.08,
+    "accel_m_s2": 0.05,
+    "accel_rad_s2": 0.3,
+    "damping_design_ratio": 0.8,
+    "reference_policy": "separate_nominal_effective_v1",
+    "reference_limits_enabled": false
+  },
+  "safety": {
+    "soft_force_N": 5.0,
+    "hard_force_N": 10.0,
+    "soft_torque_Nm": 0.25,
+    "hard_torque_Nm": 0.6,
+    "raw_force_N": 35.0,
+    "raw_torque_Nm": 3.0,
+    "startup_force_N": 1.5,
+    "startup_torque_Nm": 0.12,
+    "startup_quiet_s": 1.0,
+    "workspace_half_extent_m": [
+      0.05,
+      0.05,
+      0.05
+    ],
+    "workspace_rotation_rad": 0.25,
+    "pose_jump_m": 0.015,
+    "pose_jump_rad": 0.15,
+    "measured_speed_m_s": 0.04,
+    "measured_speed_rad_s": 0.2,
+    "max_robot_age_s": 0.06,
+    "max_hex_age_s": 0.05,
+    "max_pose_force_skew_s": 0.03,
+    "max_control_dt_s": 0.06,
+    "watchdog_timeout_s": 0.12,
+    "stop_socket_timeout_s": 0.2,
+    "workspace_soft_margin_m": 0.005,
+    "workspace_rotation_soft_margin_rad": 0.02,
+    "workspace_limits_enabled": false,
+    "arming_max_translation_m": 0.001,
+    "arming_max_rotation_rad": 0.01
+  },
+  "timing": {
+    "robot_delay_ms": 0.0,
+    "hex_delay_ms": 0.0,
+    "robot_delay_uncertainty_ms": null,
+    "hex_delay_uncertainty_ms": null,
+    "delay_calibration_id": null,
+    "max_interpolation_gap_ms": 40.0,
+    "online_pairing": "history_match_with_age_limits_v1"
+  },
+  "dataset": {
+    "rate_hz": 50,
+    "window": 16,
+    "stride": 1,
+    "exclude_limited": true,
+    "seed": 42
+  }
+}
